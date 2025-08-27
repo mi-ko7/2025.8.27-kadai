@@ -1,0 +1,128 @@
+/* ====================
+    共通スタイル
+   ==================== */
+
+body {
+  color: #333;
+  background-color: #fff;
+  font-family: "Zen Maru Gothic", serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: normal;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+body * {
+  box-sizing: border-box
+}
+
+a {
+  text-decoration: none;
+  color: #333
+}
+
+img {
+  width: 100%;
+}
+
+/* ====================
+    共通スタイル
+   ==================== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ====================
+    ヘッダー
+   ==================== */
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+  padding: 10px 20px;
+  box-sizing: border-box;
+
+  &__inner {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+}
+
+/* ====================
+    メインビジュアル
+   ==================== */
+.main-visual {
+  position: relative;
+  width: 100%;
+  text-align: center;
+
+  &__logo-container {
+    background-color: #fff8e1;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+  }
+
+  &__logo {
+    width: 100px;
+    height: auto;
+  }
+}
+
+.is-sp-visible {
+  display: none;
+}
+
+/* ====================
+    当プロジェクトについて
+   ==================== */
+
+.about {
+  p {
+    line-height: 2.5;
+    padding-top: 30px;
+  }
+
+  .highlight {
+    color: #556B2F;
+    /* 緑系の色 */
+    font-weight: bold;
+    font-size: 22px;
+  }       
+}
+
+/* ====================
+    共通スタイル
+   ==================== */
+.section {
+    padding: 40px 20px;
+    
+    &__title {
+        text-align: center;
+        font-size: 24px;
+        margin-bottom: 30px;
+        position: relative;
+        color: #556B2F; /* タイトルの色 */
+
+    }
+    
+    &__sub-title {
+        display: block;
+        font-size: 14px;
+        font-weight: bold;
+        color: #BDB76B; /* オリーブ系の色 */
+        margin-bottom: 5px;
+        letter-spacing: 2px; /* 少し間隔をあける */
+        text-align: center;
+    }
+}

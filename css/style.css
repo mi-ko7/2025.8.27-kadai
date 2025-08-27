@@ -1,0 +1,608 @@
+@charset "UTF-8";
+/* ====================
+    共通スタイル
+   ==================== */
+body {
+  color: #333;
+  background-color: #fff;
+  font-family: "Zen Maru Gothic", serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: normal;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+body * {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: #333;
+}
+
+img {
+  width: 100%;
+}
+
+/* ====================
+    共通スタイル
+   ==================== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ====================
+    ヘッダー
+   ==================== */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+  padding: 10px 20px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+.header__inner {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+/* ====================
+    メインビジュアル
+   ==================== */
+.main-visual {
+  position: relative;
+  width: 100%;
+  text-align: center;
+}
+.main-visual__logo-container {
+  background-color: #fff8e1;
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 10px;
+}
+.main-visual__logo {
+  width: 100px;
+  height: auto;
+}
+
+.is-sp-visible {
+  display: none;
+}
+
+/* ====================
+    当プロジェクトについて
+   ==================== */
+.about p {
+  line-height: 2.5;
+  padding-top: 30px;
+}
+.about .highlight {
+  color: #556B2F;
+  /* 緑系の色 */
+  font-weight: bold;
+  font-size: 22px;
+}
+
+/* ====================
+    共通スタイル
+   ==================== */
+.section {
+  padding: 40px 20px;
+}
+.section__title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 30px;
+  position: relative;
+  color: #556B2F; /* タイトルの色 */
+}
+.section__sub-title {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: #BDB76B; /* オリーブ系の色 */
+  margin-bottom: 5px;
+  letter-spacing: 2px; /* 少し間隔をあける */
+  text-align: center;
+}
+
+/* 768px までの画面サイズに適用されるスタイル */
+/* ここに 768px までの画面サイズに適用したい CSS スタイルを記述します */
+@media (max-width: 768px) {
+  /* ====================
+    ヘッダー (SP)
+   ==================== */
+  .pc-nav {
+    display: none;
+  }
+  .hamburger-menu {
+    width: 48px;
+    height: 48px;
+    background-color: #FED966;
+    border: none;
+    border-radius: 50%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    gap: 5px;
+    cursor: pointer;
+  }
+  .hamburger-menu__bar {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background-color: #4E301B;
+  }
+  /* ====================
+    main-visual (SP)
+   ==================== */
+  .main-visual {
+    height: 100vh;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    color: #2f7627;
+  }
+  .main-visual__background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../img/fv_sp.jpg);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+  }
+  .main-visual__text-box {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    padding: 0;
+    backdrop-filter: none;
+    margin-bottom: 30px;
+  }
+  .main-visual__text-box p {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+    background-color: white;
+    padding: 10px 20px;
+    width: 100%;
+  }
+  .is-sp-visible {
+    display: block;
+  }
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+  }
+  .overlay.is-active {
+    opacity: 1;
+    visibility: visible;
+  }
+  .drawer-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #fff8e1;
+    -webkit-transform: translateX(100%);
+            transform: translateX(100%);
+    -webkit-transition: -webkit-transform 0.3s ease-in-out;
+    transition: -webkit-transform 0.3s ease-in-out;
+    transition: transform 0.3s ease-in-out;
+    transition: transform 0.3s ease-in-out, -webkit-transform 0.3s ease-in-out;
+    z-index: 1000;
+    padding: 40px 20px;
+    -webkit-box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+            box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+  }
+  .drawer-menu.is-active {
+    -webkit-transform: translateX(0);
+            transform: translateX(0);
+  }
+  .drawer-menu .close-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #f1c40f;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+  }
+  .drawer-menu .drawer-logo {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  .drawer-menu .drawer-logo img {
+    width: 120px;
+    height: auto;
+  }
+  .drawer-menu .drawer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .drawer-menu .drawer-list li {
+    margin-bottom: 20px;
+  }
+  .drawer-menu .drawer-list a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+  }
+  /* ====================
+    SP専用スタイル
+   ==================== */
+  .about__visual-sp {
+    position: relative;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .about__visual-sp__images {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 20px;
+  }
+  .about__visual-sp__images img {
+    width: 100%;
+    border-radius: 10px;
+    -webkit-filter: brightness(0.8);
+            filter: brightness(0.8);
+  }
+  .about__visual-sp__text {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    -webkit-transform: translateY(-50%);
+            transform: translateY(-50%);
+    color: #2f7627;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.5;
+    -webkit-writing-mode: vertical-rl;
+        -ms-writing-mode: tb-rl;
+            writing-mode: vertical-rl;
+    text-orientation: upright;
+  }
+  .about__visual-sp__text p {
+    margin: 5px;
+    padding: 0;
+    background-color: #fff;
+    -webkit-box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.16);
+            box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.16);
+  }
+  .about__visual-sp__visual-pc {
+    display: none;
+  }
+  /* ====================
+    SP専用スタイル
+   ==================== */
+  .attempt .section__title {
+    color: #556B2F;
+  }
+  .attempt__items {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    overflow-x: scroll;
+    -ms-scroll-snap-type: x mandatory;
+        scroll-snap-type: x mandatory;
+    padding-bottom: 20px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .attempt__items::-webkit-scrollbar {
+    display: none;
+  }
+  .attempt__item {
+    -ms-flex-negative: 0;
+        flex-shrink: 0;
+    width: 80%;
+    margin-right: 20px;
+    text-align: center;
+    scroll-snap-align: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    -webkit-box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  .attempt__item img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+  }
+  .attempt__item h3 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin: 0 0 10px;
+  }
+  .attempt__item p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+    margin: 0;
+  }
+}
+@media (min-width: 769px) {
+  body {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+  /* ====================
+   PC専用スタイル
+  ==================== */
+  .header {
+    position: relative;
+    padding: 20px 40px;
+    background-color: #fff8e1;
+  }
+  .header__inner {
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+  }
+  .hamburger-menu {
+    display: none;
+  }
+  .pc-nav {
+    display: block;
+  }
+  .pc-nav__list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .pc-nav__list li {
+    margin: 0 15px;
+  }
+  .pc-nav__list a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+  }
+  .main-visual {
+    background-image: url(../img/fv.jpg);
+    height: auto;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+    -ms-flex-pack: distribute;
+        justify-content: space-around;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    padding: 50px 0;
+  }
+  .main-visual__background-image {
+    display: none;
+  }
+  .main-visual::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #fff8e1;
+    z-index: -1;
+  }
+  .main-visual__inner {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: reverse;
+        -ms-flex-direction: row-reverse;
+            flex-direction: row-reverse;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .main-visual__text-box {
+    background-color: transparent;
+    padding: 0;
+    backdrop-filter: none;
+    -webkit-box-shadow: none;
+            box-shadow: none;
+    -webkit-box-ordinal-group: 2;
+        -ms-flex-order: 1;
+            order: 1;
+  }
+  .main-visual__text-box p {
+    font-size: 20px;
+    color: #333;
+    text-shadow: none;
+  }
+  .main-visual__logo-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+    z-index: 10;
+    background-color: white;
+  }
+  .is-sp-visible {
+    display: none;
+  }
+  .is-pc-visible {
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    -webkit-transform: translateY(-50%);
+            transform: translateY(-50%);
+  }
+  .is-pc-visible p {
+    -webkit-writing-mode: vertical-rl;
+        -ms-writing-mode: tb-rl;
+            writing-mode: vertical-rl;
+    text-orientation: upright;
+    margin: 0 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #556B2F;
+  }
+  .drawer-menu,
+  .overlay {
+    display: none;
+  }
+  /* ====================
+   about  PC専用スタイル
+  ==================== */
+  .section {
+    padding: 80px 40px;
+  }
+  .section__inner {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    gap: 50px;
+  }
+  .about__images {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 20px;
+  }
+  .about__images img {
+    width: 100%;
+    border-radius: 10px;
+    -webkit-filter: brightness(0.8);
+            filter: brightness(0.8);
+  }
+  .about__visual-pc {
+    display: block;
+    font-size: 28px;
+    font-weight: bold;
+    color: #556B2F;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  .about__text {
+    width: 100%;
+    text-align: center;
+  }
+  .attempt .section__title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 50px;
+  }
+  .attempt__items {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    overflow-x: hidden;
+    padding: 0;
+    gap: 20px;
+  }
+  .attempt__item {
+    -webkit-box-flex: 1;
+        -ms-flex: 1;
+            flex: 1;
+    padding: 20px;
+  }
+}/*# sourceMappingURL=style.css.map */
